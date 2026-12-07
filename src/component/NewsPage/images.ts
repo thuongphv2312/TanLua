@@ -1346,3 +1346,11 @@ export const PIN15CELLG3HEL15FRL75 = [
 export const HT230 = [
   "https://i.postimg.cc/Qx41SfK6/May-cat-tia-hang-rao-HT230.png"
 ]
+
+export const TA22TH = [
+  "https://i.postimg.cc/wjtxCmLx/Dau-rua-TA22.png"
+]
+
+export const TA30TH = [
+  "https://i.postimg.cc/9FkCYQKr/Dau-rua-TA30.png"
+]
