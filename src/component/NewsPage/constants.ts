@@ -21,12 +21,19 @@ const MACHINE_NAME = {
 
 
 
-// Thông tin liên hệ công ty
-export const COMPANY_NAME = 'Công ty TNHH thương mại và dịch vụ Sang Phát';
+// Thông tin liên hệ & pháp lý công ty
+export const COMPANY_NAME = 'Công ty TNHH Thương mại và Dịch vụ Sang Phát';
+export const COMPANY_SHORT_NAME = 'SANG PHAT S&T CO., LTD';
+export const COMPANY_INTERNATIONAL_NAME = 'SANG PHAT SERVICE AND TRADING COMPANY LIMITED';
+export const COMPANY_TAX_CODE = '0601222092';
+export const LEGAL_REPRESENTATIVE = 'Phạm Thế Tuyền';
+export const COMPANY_ISSUE_DATE = '04/10/2021';
+export const TAX_AUTHORITY = 'Thuế cơ sở 9 tỉnh Ninh Bình';
+export const COMPANY_PHONE = '0913 992 182';
 export const HOTLINE = '0833.090.186';
 export const EMAIL = 'tl0913992182@gmail.com';
 export const RECRUITMENT_EMAIL = 'tuyendung@tanlua.com.vn';
-export const ADDRESS = 'Nghĩa Thái, Nghĩa Hưng, Nam Định';
+export const ADDRESS = 'Xóm 16, Xã Nghĩa Hưng, Tỉnh Ninh Bình, Việt Nam';
 
 
 export const CATEGORIES = [

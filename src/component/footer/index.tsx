@@ -6,9 +6,32 @@ import {
   MailOutlined,
   FacebookFilled,
   InstagramOutlined,
+  SafetyCertificateOutlined,
+  UserOutlined,
 } from '@ant-design/icons';
-import { HOTLINE, ADDRESS, EMAIL, COMPANY_NAME } from '../NewsPage/constants';
+import {
+  HOTLINE,
+  ADDRESS,
+  EMAIL,
+  COMPANY_NAME,
+  COMPANY_SHORT_NAME,
+  COMPANY_TAX_CODE,
+  LEGAL_REPRESENTATIVE,
+  COMPANY_ISSUE_DATE,
+  TAX_AUTHORITY,
+  COMPANY_PHONE,
+} from '../NewsPage/constants';
 import GoogleMap from '../GoogleMap';
+
+const LinkItem = ({ href, children, onClick }: { href: string; children: React.ReactNode; onClick?: React.MouseEventHandler }) => (
+  <a
+    href={href}
+    onClick={onClick}
+    className="block mb-2 !text-gray-600 text-sm hover:!text-red-600 transition-colors duration-200"
+  >
+    {children}
+  </a>
+);
 
 const AppFooter = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -21,16 +44,6 @@ const AppFooter = () => {
       element.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   };
-
-  const LinkItem = ({ href, children, onClick }: { href: string; children: React.ReactNode; onClick?: React.MouseEventHandler }) => (
-    <a
-      href={href}
-      onClick={onClick}
-      className="block mb-2 !text-gray-600 text-sm hover:!text-red-600 transition-colors duration-200"
-    >
-      {children}
-    </a>
-  );
 
   return (
     <ConfigProvider theme={{ algorithm: theme.defaultAlgorithm }}>
@@ -47,6 +60,12 @@ const AppFooter = () => {
                 className="max-w-[80%] mb-4 h-auto"
                 loading='lazy'
               />
+              {/* <p className="text-sm font-bold text-gray-800 uppercase mb-1">
+                {COMPANY_NAME}
+              </p>
+              <p className="text-xs font-medium text-gray-500 mb-2">
+                ({COMPANY_SHORT_NAME})
+              </p> */}
               <p className="text-sm font-semibold text-gray-700">
                 Cung cấp sản phẩm chất lượng từ các thương hiệu hàng đầu.
               </p>
@@ -122,8 +141,8 @@ const AppFooter = () => {
 
           {/* CỘT 4: ĐĂNG KÝ NHẬN TIN & THANH TOÁN */}
           <div className="flex flex-col items-start text-left">
-            <h4 className="text-lg font-bold mb-5 text-gray-800 uppercase">Đăng ký nhận tin</h4>
-            <div style={{ display: 'flex', marginBottom: '30px', width: '100%' }}>
+            {/* <h4 className="text-lg font-bold mb-5 text-gray-800 uppercase">Đăng ký nhận tin</h4> */}
+            {/* <div style={{ display: 'flex', marginBottom: '30px', width: '100%' }}>
               <Input placeholder="Nhập địa chỉ email" style={{ borderRadius: '4px 0 0 4px', height: '40px' }} />
               <Button
                 style={{
@@ -137,7 +156,7 @@ const AppFooter = () => {
               >
                 Đăng ký
               </Button>
-            </div>
+            </div> */}
 
             <h4 className="text-lg font-bold mb-5 text-gray-800 uppercase">Phương thức thanh toán</h4>
             <div className="bg-white p-3 rounded-lg shadow-sm inline-block w-full sm:w-auto border border-gray-100">
@@ -149,21 +168,46 @@ const AppFooter = () => {
               </div>
             </div>
 
-            <div className="mt-6">
+            {/* <div className="mt-6">
               <img
                 src="https://i.ibb.co/pB4gs0Nz/logo-bct.png"
                 alt="Đã thông báo bộ công thương"
                 className="h-16 w-auto object-contain"
                 loading='lazy'
               />
-            </div>
+            </div> */}
           </div>
         </div>
 
         <Divider className="my-8 border-gray-300" />
 
-        <div className="text-center text-gray-500 text-sm italic">
-          © Bản quyền thuộc về {COMPANY_NAME}
+        <div className="text-center text-gray-600 text-xs sm:text-sm space-y-1.5 leading-relaxed">
+          <p className="font-bold text-gray-800 uppercase">
+            {COMPANY_NAME}
+          </p>
+          <p>
+            Địa chỉ trụ sở: {ADDRESS}
+          </p>
+          <p>
+            Mã số thuế / Số GCN ĐKDN: <span className="font-semibold">{COMPANY_TAX_CODE}</span> | Ngày hoạt động: {COMPANY_ISSUE_DATE} | Quản lý bởi: {TAX_AUTHORITY}
+          </p>
+          <p>
+            Người đại diện: {LEGAL_REPRESENTATIVE} | Điện thoại:{' '}
+            <a href={`tel:${COMPANY_PHONE.replace(/\s+/g, '')}`} className="!text-gray-600 hover:!text-red-600 font-medium">
+              {COMPANY_PHONE}
+            </a>{' '}
+            - Hotline:{' '}
+            <a href={`tel:${HOTLINE.replace(/\./g, '')}`} className="!text-gray-600 hover:!text-red-600 font-medium">
+              {HOTLINE}
+            </a>{' '}
+            | Email:{' '}
+            <a href={`mailto:${EMAIL}`} className="!text-gray-600 hover:!text-red-600 font-medium">
+              {EMAIL}
+            </a>
+          </p>
+          <p className="text-gray-500 italic pt-1">
+            © Bản quyền thuộc về {COMPANY_NAME}
+          </p>
         </div>
 
         <Modal
