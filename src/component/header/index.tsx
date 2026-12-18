@@ -25,7 +25,7 @@ const HeaderContainer = ({
   const [searchValue, setSearchValue] = useState('');
   const screens = useBreakpoint();
   const navigate = useNavigate();
-  const [retailerName, setRetailerName] = useState<string | null>(null);
+  // const [retailerName, setRetailerName] = useState<string | null>(null);
   const searchInputRef = useRef<any>(null);
 
   useEffect(() => {
@@ -38,7 +38,7 @@ const HeaderContainer = ({
     return () => window.removeEventListener('focus_search_input', handleFocus);
   }, []);
 
-  /* Session Check Logic */
+  /* Session Check Logic
   const checkSession = () => {
     try {
       const session = sessionStorage.getItem('kiot_admin_session');
@@ -58,6 +58,7 @@ const HeaderContainer = ({
     window.addEventListener('kiot_session_changed', checkSession);
     return () => window.removeEventListener('kiot_session_changed', checkSession);
   }, []);
+  */
 
   // Logic typing placeholder
   const placeholderTexts = useMemo(() => [
