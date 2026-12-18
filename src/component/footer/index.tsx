@@ -1,20 +1,17 @@
 import React, { useState } from 'react';
-import { Modal, Divider, Input, Button, ConfigProvider, theme } from 'antd';
+import { Modal, Divider, ConfigProvider, theme } from 'antd';
 import {
   EnvironmentOutlined,
   PhoneOutlined,
   MailOutlined,
   FacebookFilled,
   InstagramOutlined,
-  SafetyCertificateOutlined,
-  UserOutlined,
 } from '@ant-design/icons';
 import {
   HOTLINE,
   ADDRESS,
   EMAIL,
   COMPANY_NAME,
-  COMPANY_SHORT_NAME,
   COMPANY_TAX_CODE,
   LEGAL_REPRESENTATIVE,
   COMPANY_ISSUE_DATE,
