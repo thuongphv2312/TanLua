@@ -2,7 +2,7 @@ import { Input, Space, Typography, Layout, Grid } from 'antd';
 import {
   SearchOutlined,
   PhoneOutlined,
-  UserOutlined
+  // UserOutlined
   // ShoppingCartOutlined
 } from '@ant-design/icons';
 import { useNavigate } from 'react-router-dom';
@@ -176,7 +176,7 @@ const HeaderContainer = ({
           </Space>
         }
 
-        {screens.md &&
+        {/* {screens.md &&
           <Space size="middle" style={{ minWidth: '120px' }} className="cursor-pointer group transition-all" onClick={() => navigate('/kiot-admin')}>
             <UserOutlined className="group-hover:scale-110 transition-transform" style={{ fontSize: '26px', color: '#fff' }} />
             <div style={{ display: 'flex', flexDirection: 'column' }}>
@@ -186,7 +186,7 @@ const HeaderContainer = ({
               <Text style={{ fontSize: '12px', color: '#ffcccc' }}>{retailerName ? 'Quản lý' : 'Đăng nhập'}</Text>
             </div>
           </Space>
-        }
+        } */}
 
         {/* Theme Toggle - Desktop */}
         {screens.md && (
